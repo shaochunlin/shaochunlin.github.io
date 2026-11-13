@@ -1,0 +1,42 @@
+个人主页手动修改说明
+
+一、本地修改文字
+1. 先复制一份 index.html 作为备份。
+2. 右键 index.html，选择“打开方式”→“记事本”或你常用的文字/代码编辑器。
+   也可以在 Codex 的文件编辑器中打开它。
+3. 按 Ctrl+F 搜索页面上想修改的一小段文字。
+4. 修改对应文字，保留周围的 <p>、</p>、<a> 等标签。
+5. 按 Ctrl+S 保存；编码保持 UTF-8，文件名保持 index.html。
+6. 双击 index.html 用浏览器打开，或刷新已有的预览页面查看结果。
+   本地保存不会立即更新 GitHub；网站发布后，还需要把修改上传到 GitHub。
+
+例子：
+<p>I am currently applying for postdoctoral positions.</p>
+修改 <p> 与 </p> 之间的英文即可。
+
+文件前面的 <style> 部分控制样式。不调整排版时，通常无需改动它。
+正文从 <body> 开始，已为姓名、简介和论文添加中文注释。
+
+二、更换 CV 或照片
+- 新 CV：替换 cv.pdf，保持文件名不变，导航栏链接会继续有效。
+- 新照片：替换 portrait.jpg，保持文件名不变。
+照片文件本身保持原样，页面通过 CSS 控制显示区域。
+CV 和照片应始终与 index.html 放在同一文件夹。
+
+三、修改链接
+找到 href="..."，只修改引号中的网址。
+例如 href="https://arxiv.org/abs/2611.15788"。
+邮箱链接应写作 href="mailto:cshao@umass.edu"。
+
+四、网站发布后在 GitHub 上修改
+1. 登录 GitHub，进入你的主页仓库。
+2. 打开 index.html，点击编辑按钮（铅笔图标）。
+3. 修改文字后点击 Commit changes，保存本次修改。
+4. GitHub Pages 会按仓库设置重新发布，稍等片刻后刷新主页。
+5. 替换 CV 或照片时，可以使用 Add file → Upload files 上传同名文件。
+
+GitHub 官方编辑说明：
+https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files
+
+主页地址：https://shaochunlin.github.io/
+GitHub 仓库：https://github.com/shaochunlin/shaochunlin.github.io

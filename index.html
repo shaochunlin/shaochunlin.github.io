@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chunlin Shao is a mathematics Ph.D. student at UMass Amherst working in geometric representation theory and algebraic geometry, currently applying for postdoctoral positions.">
+  <meta name="theme-color" content="#183b50">
+  <meta property="og:title" content="Chunlin Shao | Mathematics">
+  <meta property="og:description" content="Mathematics Ph.D. student at UMass Amherst. Geometric representation theory and algebraic geometry.">
+  <meta property="og:type" content="website">
+  <title>Chunlin Shao | Mathematics</title>
+  <style>
+    :root { color-scheme: light; --ink:#252c31; --muted:#5d6870; --accent:#185b7a; --rule:#dce2e5; }
+    * { box-sizing:border-box; }
+    html { scroll-padding-top:24px; }
+    body { margin:0; background:#fff; color:var(--ink); font-family:Charter,"Bitstream Charter",Georgia,"Times New Roman",serif; font-size:17px; line-height:1.68; }
+    .page { width:min(100% - 64px,900px); margin:0 auto; }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:3px; }
+    a:hover { color:#113e54; text-decoration-thickness:2px; }
+    a:focus-visible { outline:2px solid var(--accent); outline-offset:5px; border-radius:2px; }
+    p { margin:0 0 14px; }
+    p:last-child { margin-bottom:0; }
+    .sans { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
+    .masthead { padding-top:64px; }
+    .identity { display:flex; align-items:flex-start; justify-content:space-between; gap:36px; padding-bottom:28px; }
+    .identity-text { min-width:0; }
+    .portrait { flex:0 0 170px; width:170px; aspect-ratio:4/5; overflow:hidden; border-radius:4px; }
+    .portrait img { display:block; width:100%; height:100%; object-fit:cover; transform:scale(1.55); transform-origin:50% 65%; }
+    h1 { margin:0 0 10px; font-size:48px; line-height:1.15; font-weight:400; letter-spacing:-.025em; color:#183b50; }
+    .email { margin:0; font-size:17px; }
+    nav { border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:12px 0; }
+    nav ul { display:flex; flex-wrap:wrap; gap:8px 25px; margin:0; padding:0; list-style:none; font-size:13px; }
+    nav a { color:var(--muted); text-decoration:none; }
+    nav a:hover { color:var(--accent); text-decoration:underline; }
+    .intro { max-width:800px; padding:29px 0 32px; font-size:18px; line-height:1.75; }
+    .section { display:grid; grid-template-columns:145px minmax(0,1fr); gap:24px; border-top:1px solid var(--rule); padding:30px 0; scroll-margin-top:24px; }
+    h2 { margin:0; font-size:21px; line-height:1.35; font-weight:400; color:#183b50; }
+    h3 { margin:0 0 13px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; font-size:13px; line-height:1.5; font-weight:600; }
+    .muted,.detail { color:var(--muted); }
+    .detail { display:block; font-size:14px; line-height:1.65; margin-top:3px; }
+    .paper-list { list-style:none; margin:0; padding:0; }
+    .paper-title { font-style:italic; }
+    .paper-entry { display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 12px; }
+    .paper-meta { margin-left:auto; text-align:right; color:var(--muted); font-size:13px; }
+    .entries { list-style:none; padding:0; margin:0; }
+    .entries li + li { margin-top:20px; }
+    .entry-title { font-weight:400; }
+    .dated { display:flex; justify-content:space-between; align-items:baseline; gap:8px 20px; }
+    .date { flex-shrink:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; color:var(--muted); font-size:12px; }
+    .education .detail { color:var(--ink); font-size:15px; }
+    .education .date { color:var(--ink); font-family:inherit; font-size:14px; }
+    .course-title { font-weight:400; }
+    .teaching-entry { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:6px 20px; align-items:baseline; }
+    .teaching-dates { text-align:right; color:var(--muted); font-size:14px; line-height:1.65; }
+    .institution + .institution { margin-top:25px; }
+    footer { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px 20px; border-top:1px solid var(--rule); padding:20px 0 35px; color:var(--muted); font-size:12px; }
+    footer a { color:var(--muted); }
+    .skip { position:absolute; top:-100px; left:16px; padding:8px 12px; background:#fff; z-index:10; }
+    .skip:focus { top:10px; }
+    @media(max-width:700px) {
+      .page { width:calc(100% - 40px); }
+      .masthead { padding-top:34px; }
+      h1 { font-size:39px; }
+      nav ul { gap:8px 21px; }
+      .intro { font-size:17px; padding:24px 0 27px; }
+      .section { grid-template-columns:1fr; gap:14px; padding:25px 0; }
+      h2 { font-size:23px; }
+      .dated { display:block; }
+      .date { display:block; margin-top:2px; }
+      .identity { gap:20px; padding-bottom:25px; }
+      .portrait { flex-basis:130px; width:130px; }
+      .teaching-entry { grid-template-columns:1fr; }
+    }
+    @media(max-width:540px) {
+      .identity { gap:16px; }
+      .identity h1 { font-size:32px; }
+      .email { font-size:16px; overflow-wrap:anywhere; }
+      .portrait { flex-basis:104px; width:104px; }
+    }
+    @media print {
+      .page { width:100%; }
+      body { font-size:11pt; }
+      .masthead { padding-top:0; }
+      h1 { font-size:28pt; }
+      nav,.skip,footer a { display:none; }
+      .intro { font-size:11pt; padding:15px 0; }
+      .section { padding:14px 0; grid-template-columns:110px minmax(0,1fr); break-inside:avoid; }
+      h2 { font-size:14pt; }
+      a { color:inherit; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip sans" href="#main">Skip to content</a>
+  <div class="page" id="top">
+    <header class="masthead">
+      <!-- 编辑姓名和邮箱；更换照片时替换同文件夹中的 portrait.jpg。 -->
+      <div class="identity">
+        <div class="identity-text">
+          <h1>Chunlin Shao</h1>
+          <p class="email"><a href="mailto:cshao@umass.edu">cshao@umass.edu</a></p>
+        </div>
+        <div class="portrait"><img src="portrait.jpg" width="1600" height="1064" alt="Chunlin Shao outdoors at a canyon" fetchpriority="high"></div>
+      </div>
+      <nav class="sans" aria-label="Page sections">
+        <ul>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#papers">Papers</a></li>
+          <li><a href="#talks">Talks</a></li>
+          <li><a href="#teaching">Teaching</a></li>
+          <li><a href="cv.pdf">CV (PDF)</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <!-- 编辑个人简介：修改下面 p 标签之间的文字。 -->
+      <div class="intro">
+        <p>I am a Ph.D. student in Mathematics at the <a href="https://www.umass.edu/mathematics-statistics/">University of Massachusetts Amherst</a>, under the supervision of Ivan Mirković. I work in geometric representation theory and algebraic geometry. I expect to complete my Ph.D. in July 2027. I am currently applying for postdoctoral positions.</p>
+      </div>
+
+      <!-- 教育经历与 CV 一致：学校及日期、学位、导师、论文。 -->
+      <section class="section education" id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <ol class="entries">
+          <li>
+            <div class="dated"><strong>University of Massachusetts Amherst</strong><span class="date">Sep. 2021–present</span></div>
+            <span class="detail">Ph.D. in Mathematics, expected July 2027<br>Advisor: Ivan Mirković<br>Dissertation: <em>Affine Grassmannian from divisors</em></span>
+          </li>
+          <li>
+            <div class="dated"><span><strong>Peking University</strong>, China</span><span class="date">Sep. 2017–Jul. 2020</span></div>
+            <span class="detail">M.S. in Mathematics<br>Advisor: Wen-Wei Li</span>
+          </li>
+          <li>
+            <div class="dated"><span><strong>Peking University</strong>, China</span><span class="date">Sep. 2013–Jul. 2017</span></div>
+            <span class="detail">B.A. in Mathematics</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 编辑论文：标题在 paper-title 中，网址在 href 的引号内。 -->
+      <section class="section" id="papers" aria-labelledby="papers-heading">
+        <h2 id="papers-heading">Papers &amp;<br>preprints</h2>
+        <div>
+          <ol class="paper-list">
+            <li>
+              <p class="paper-entry"><span><em class="paper-title">Affine Grassmannian from divisors</em>.</span><span class="paper-meta">Preprint, 2026 · <a href="https://arxiv.org/abs/2611.15788">arXiv:2611.15788</a>.</span></p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="talks" aria-labelledby="talks-heading">
+        <h2 id="talks-heading">Selected talks</h2>
+        <ul class="entries">
+          <li>
+            <a href="https://www.umass.edu/mathematics-statistics/events/chunlin-shao-umass-zastava-spaces-and-factorization-structures">Zastava Spaces and Factorization Structures</a>
+            <span class="detail">Representation Theory Seminar, UMass Amherst · <time datetime="2026-10-14">October 14, 2026</time></span>
+            <span class="detail">Algebra/Topology Seminar, University at Albany, SUNY · <time datetime="2026-04">April 2026</time></span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="teaching" aria-labelledby="teaching-heading">
+        <h2 id="teaching-heading">Teaching</h2>
+        <div>
+          <div class="institution">
+            <h3>University of Massachusetts Amherst · Teaching Assistant</h3>
+            <ul class="entries">
+              <li class="teaching-entry"><span class="course-title">MATH 233: Multivariable Calculus</span><span class="teaching-dates">Fall 2026; Summer 2024;<br>Fall 2023; Summer 2022</span></li>
+              <li class="teaching-entry"><span class="course-title">MATH 331: Ordinary Differential Equations</span><span class="teaching-dates">Summer 2026; Winter 2025;<br>Spring and Fall 2024;<br>Winter and Summer 2023</span></li>
+              <li class="teaching-entry"><span class="course-title">MATH 235: Linear Algebra</span><span class="teaching-dates">Winter 2024</span></li>
+            </ul>
+          </div>
+          <div class="institution">
+            <h3>Peking University · Teaching Assistant</h3>
+            <ul class="entries">
+              <li class="teaching-entry"><span class="course-title">Commutative Ring Theory</span><span class="teaching-dates">Spring 2019</span></li>
+              <li class="teaching-entry"><span class="course-title">Advanced Algebra I</span><span class="teaching-dates">Fall 2017</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </main>
+    <footer class="sans"><span>Updated November 2026</span><a href="#top">Back to top ↑</a></footer>
+  </div>
+</body>
+</html>
